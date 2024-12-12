@@ -1,10 +1,10 @@
-**# Character Creation!**
+**# Session Tracking!**
 
  After clicking on the Session Tracker element in the navbar you will be routed to the following page: 
 
 ![image](https://github.com/user-attachments/assets/7f0c67ad-8c36-4310-9f45-3cf98b11bfcf)
 
-This page provides the simplistic functionality of allowing the user to create & edit documents relating to sessions in DND. It allows the user to . Access any previously saved or created sessions which will be loaded in from my server on **MongoDB**. Each will be displayed sequentially below the explanation and create session buttons on the page.
+This page provides the simplistic functionality of allowing the user to create & edit documents relating to sessions in DND. It allows the user to access any previously saved or created sessions which will be loaded in from my server on **MongoDB**. Each will be displayed sequentially below the explanation and create session buttons on the page.
 ![image](https://github.com/user-attachments/assets/5ab5bdf1-5a60-4764-80ca-a5a8728cb7fa)
 
 You will notice on the individual cards the details of the session are displayed, such as:
