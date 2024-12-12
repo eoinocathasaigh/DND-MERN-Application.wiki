@@ -13,6 +13,7 @@ You will notice on the individual cards the details of the encounter are display
 **- Encounter Name**
 
 **- Number of fighters**
+
 While it may seem empty right now, the user is able to access the details of this session by hitting the **Play** button on the session. Doing so brings them to this page: 
 
 ![image](https://github.com/user-attachments/assets/436ac2eb-e66a-4180-8640-456bea0f5090)
