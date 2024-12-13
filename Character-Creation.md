@@ -4,6 +4,7 @@
 ![image](https://github.com/user-attachments/assets/5e6df228-e102-45fe-94d4-93c22a11a7f8)
 
 This page provides the simplistic functionality of allowing the user to create & edit their very own characters. Any previously saved or created characters will be loaded in from my server on **MongoDB**. Each will be displayed sequentially below the explanation and create character buttons on the page.
+
 ![image](https://github.com/user-attachments/assets/a23f10a3-b27a-4b4a-9406-9c5eaa9ed4f3)
 
 You will notice on the individual cards the details of the character are displayed, such as:
